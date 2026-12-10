@@ -1,0 +1,4 @@
+,model__n_neighbors,model__p,model__weights,model__C,model__class_weight,model__max_depth,model__min_samples_leaf,model__n_estimators
+KNN,31,1,uniform,,,,,
+Logistic Regression,,,,0.01,balanced,,,
+Random Forest,,,,,balanced_subsample,10,5,100

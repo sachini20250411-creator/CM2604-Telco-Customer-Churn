@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC
+KNN,0.782,0.594,0.567,0.58,0.829
+Logistic Regression,0.744,0.512,0.783,0.619,0.84
+Random Forest,0.765,0.541,0.751,0.629,0.841
