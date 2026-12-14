@@ -1,0 +1,3 @@
+SeniorCitizen,Customers,True Positive Rate,False Positive Rate
+No,1187,0.688,0.192
+Yes,222,0.888,0.427
