@@ -1,4 +1,4 @@
-,model__n_neighbors,model__p,model__weights,model__C,model__class_weight,model__max_depth,model__min_samples_leaf,model__n_estimators
-KNN,31,1,uniform,,,,,
-Logistic Regression,,,,0.01,balanced,,,
-Random Forest,,,,,balanced_subsample,10,5,100
+,model__n_neighbors,model__p,model__weights,model__C,model__class_weight,model__max_depth,model__min_samples_leaf,model__n_estimators,Best_CV_F1
+KNN,21,1,uniform,,,,,,0.601257301603685
+Logistic Regression,,,,0.01,balanced,,,,0.6299026092354799
+Random Forest,,,,,balanced_subsample,20,3,300,0.6327325866054203

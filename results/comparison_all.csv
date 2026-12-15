@@ -1,7 +1,7 @@
 Setting,Model,Accuracy,Precision,Recall,F1,ROC-AUC
-A: Default,KNN,0.757,0.543,0.537,0.54,0.777
-A: Default,Logistic Regression,0.799,0.653,0.519,0.578,0.842
-A: Default,Random Forest,0.782,0.614,0.484,0.541,0.821
-B: Tuned,KNN,0.782,0.594,0.567,0.58,0.829
-B: Tuned,Logistic Regression,0.744,0.512,0.783,0.619,0.84
-B: Tuned,Random Forest,0.765,0.541,0.751,0.629,0.841
+A: Baseline (Untuned),KNN,0.752,0.534,0.521,0.528,0.777
+A: Baseline (Untuned),Logistic Regression,0.798,0.651,0.519,0.577,0.842
+A: Baseline (Untuned),Random Forest,0.775,0.599,0.463,0.522,0.818
+B: Tuned,KNN,0.781,0.594,0.559,0.576,0.826
+B: Tuned,Logistic Regression,0.742,0.509,0.783,0.617,0.84
+B: Tuned,Random Forest,0.776,0.565,0.676,0.616,0.838

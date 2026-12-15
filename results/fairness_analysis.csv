@@ -1,3 +1,5 @@
-SeniorCitizen,Customers,True Positive Rate,False Positive Rate
-No,1187,0.688,0.192
-Yes,222,0.888,0.427
+Attribute,Group,Customers,True Positive Rate,False Positive Rate,Actual churn rate
+SeniorCitizen,No,1187,0.736,0.246,0.233
+SeniorCitizen,Yes,222,0.918,0.476,0.441
+gender,Female,687,0.772,0.269,0.281
+gender,Male,722,0.796,0.277,0.251
